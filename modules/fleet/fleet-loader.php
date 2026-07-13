@@ -4,13 +4,10 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-/**
- * Fleet module files.
- */
 $files = array(
     'vehicle.php',
 
-    // Enable these only after each migration is completed:
+    // Future migrations:
     // 'maintenance.php',
     // 'insurance.php',
     // 'licence.php',
