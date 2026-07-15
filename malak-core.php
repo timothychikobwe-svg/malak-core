@@ -36,8 +36,12 @@ function malak_core_require_file($relative_path) {
  */
 function malak_core_load_plugin() {
     malak_core_require_file('includes/helpers.php');
-    malak_core_require_file('includes/module-loader.php');
+    malak_core_require_file('shared/Support/Application.php');
     malak_core_require_file('admin/admin-menu.php');
+
+    if (class_exists('Malak_Core_Application')) {
+        Malak_Core_Application::instance();
+    }
 }
 add_action('plugins_loaded', 'malak_core_load_plugin');
 
