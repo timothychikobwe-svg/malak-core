@@ -43,6 +43,7 @@ function malak_core_load_plugin() {
         Malak_Core_Application::instance();
     }
 }
+
 add_action('plugins_loaded', 'malak_core_load_plugin');
 
 
